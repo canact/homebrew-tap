@@ -1,25 +1,25 @@
 class Canact < Formula
   desc "Probe an LLM and return host policy: max tools, edit format, XML fallback, JSON repair"
   homepage "https://github.com/canact/canact"
-  version "0.13.0"
+  version "0.13.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/canact/canact/releases/download/v0.13.0/canact-aarch64-apple-darwin.tar.xz"
-      sha256 "ba2dd801b4f3c85e49a0ffa8cee763781168c58817e11aee40da61fea51d7201"
+      url "https://github.com/canact/canact/releases/download/v0.13.1/canact-aarch64-apple-darwin.tar.xz"
+      sha256 "a73ae79b9389a4a2b8cfb47d40fe541196764525b6ef99188d034d69269f8e3e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/canact/canact/releases/download/v0.13.0/canact-x86_64-apple-darwin.tar.xz"
-      sha256 "b332bcc48eda3206edf7af80f3687c786d50195754cf4cedd742b3097a02fd58"
+      url "https://github.com/canact/canact/releases/download/v0.13.1/canact-x86_64-apple-darwin.tar.xz"
+      sha256 "aff1032ae00529128b3b27295346dd6ab0bcfd15dd7aec7bc6a1e7fc6ee114c5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/canact/canact/releases/download/v0.13.0/canact-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e6be3682810094485557160c738ef604611b50d8d3a567b9b3b561258eb6facf"
+      url "https://github.com/canact/canact/releases/download/v0.13.1/canact-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "cd2b7050a22b6144cb3c135df26535d8c197ae1b943914f7126b819263dd827c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/canact/canact/releases/download/v0.13.0/canact-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "51c3dfd2286c7b4b211424233a3fb05436895eef59eb0cd07fde5db8999ae56f"
+      url "https://github.com/canact/canact/releases/download/v0.13.1/canact-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c275c67a786f3391923269de2f52994ad9993d3953a2021065d2b608b813d18e"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
